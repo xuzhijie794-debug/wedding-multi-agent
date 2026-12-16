@@ -111,7 +111,6 @@ cd marry-ai && pnpm dev
 
 ## 致谢
 
-- 架构与课程思路来自 [LangChain Academy](https://academy.langchain.com) 多智能体课程
 - 前端基于 [langchain-ai/agent-chat-ui](https://github.com/langchain-ai/agent-chat-ui) 定制
 - 音乐数据来自 [Chinook](https://github.com/lerocha/chinook-database) 示例数据库
 

@@ -1,14 +1,14 @@
 # 婚礼 Multi-Agent 项目学习指南
 
 > 配套文件：`Multi Agent.py`（终端版）、`app/agents/wedding_agent.py`（网页版，逻辑相同）
-> 运行方式：终端版见文末；网页版 = `langgraph dev`（langgraphy 环境，2024 端口）+ `marry-ai`（3000 端口）
+> 运行方式：终端版见文末；网页版 = `langgraph dev`（2024 端口）+ `marry-ai`（3000 端口）
 
-## 0. 这个项目在课程里的位置
+## 0. 涉及的知识面
 
-- 第 2 章（LangChain 入门）：模型、消息、工具 → 本项目的砖头
-- 第 3 章（LangChain 高级）：agent 循环、MCP、SQL → 本项目的骨架
-- 第 5 章（LangGraph）：状态图、持久化 → 本项目的地基
-- **本项目 = 三章知识的综合应用**：一个 supervisor 多 agent 系统 + MCP + SQL + 网页前端
+- LangChain 基础：模型、消息、工具 → 本项目的砖头
+- LangChain 进阶：agent 循环、MCP、SQL → 本项目的骨架
+- LangGraph：状态图、持久化 → 本项目的地基
+- **本项目 = 三块知识的综合应用**：一个 supervisor 多 agent 系统 + MCP + SQL + 网页前端
 
 ## 1. 三层架构（谁负责什么）
 
