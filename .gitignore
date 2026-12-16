@@ -1,0 +1,27 @@
+# 密钥与环境
+.env
+.env.local
+.env*.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# LangGraph 本地运行数据（含会话历史）
+.langgraph_api/
+.langgraph/
+
+# 前端
+node_modules/
+.next/
+out/
+
+# 本地运行残留（不包含要提交的 resources/Chinook.db）
+resources/checkpoint.db*
+resources/personal_chief.db*
+
+# 杂项
+.DS_Store
+Thumbs.db

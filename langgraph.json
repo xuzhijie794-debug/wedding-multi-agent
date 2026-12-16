@@ -1,0 +1,7 @@
+{
+    "dependencies": ["."],
+    "graphs": {
+        "wedding_agent": "./app/agents/wedding_agent.py:agent"
+    },
+    "env": ".env"
+}

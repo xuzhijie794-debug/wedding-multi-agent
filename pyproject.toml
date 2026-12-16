@@ -1,0 +1,18 @@
+[project]
+name = "wedding-multi-agent"
+version = "0.1.0"
+description = "婚礼策划 Multi-Agent：supervisor 协调员 + 航班/场地/播放列表三个专家 agent，Ollama 本地模型 + MCP + Tavily + SQL"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=1.4.7",
+    "langchain-community>=0.4.2",
+    "langchain-ollama>=1.1.0",
+    "langchain-tavily>=0.2.18",
+    "langchain-mcp-adapters>=0.3.2",
+    "langgraph>=1.2.0",
+    "python-dotenv>=1.0.0",
+    "uv>=0.13.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
